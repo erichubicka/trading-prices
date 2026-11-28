@@ -1,5 +1,5 @@
 {
-"updated_at": "2026-11-28T04:14:44Z",
+"updated_at": "2026-11-28T16:10:41Z",
 "source": "Yahoo Finance via yfinance (unofficial; personal use)",
 "note": "Actual daily closes (NOT adjusted for splits or dividends). History in data/closes/YYYY-MM.json. Splits are listed in data/splits.json: divide prices before a split date by its ratio to compare. Dividends (ex-date -> cash per share) are in data/dividends.json.",
 "splits_last_90_days": {
@@ -414,8 +414,8 @@
 "close": 264.2
 },
 "BIP-UN.TO": {
-"date": "2026-11-26",
-"close": 63.43
+"date": "2026-11-27",
+"close": 64.71
 },
 "BIR.TO": {
 "date": "2026-11-27",
@@ -3119,7 +3119,7 @@
 },
 "XEI.TO": {
 "date": "2026-11-27",
-"close": 39.615
+"close": 39.62
 },
 "XEL": {
 "date": "2026-11-27",
@@ -3143,7 +3143,7 @@
 },
 "XIC.TO": {
 "date": "2026-11-27",
-"close": 55.735
+"close": 55.74
 },
 "XIT.TO": {
 "date": "2026-11-27",
@@ -3223,7 +3223,7 @@
 },
 "XUT.TO": {
 "date": "2026-11-27",
-"close": 37.895
+"close": 37.9
 },
 "XUU.TO": {
 "date": "2026-11-27",
