@@ -1,5 +1,5 @@
 {
-"updated_at": "2026-12-03T21:49:00Z",
+"updated_at": "2026-12-04T11:16:16Z",
 "source": "Yahoo Finance via yfinance (unofficial; personal use)",
 "note": "Actual daily closes (NOT adjusted for splits or dividends). History in data/closes/YYYY-MM.json. Splits are listed in data/splits.json: divide prices before a split date by its ratio to compare. Dividends (ex-date -> cash per share) are in data/dividends.json.",
 "splits_last_90_days": {
@@ -23,7 +23,7 @@
 "missing": [],
 "usdcad": {
 "date": "2026-12-03",
-"usdcad": 1.42699
+"usdcad": 1.42324
 },
 "closes": {
 "A": {
@@ -1412,7 +1412,7 @@
 },
 "HST": {
 "date": "2026-12-03",
-"close": 25.655
+"close": 25.66
 },
 "HSY": {
 "date": "2026-12-03",
@@ -1472,7 +1472,7 @@
 },
 "IDXX": {
 "date": "2026-12-03",
-"close": 712.045
+"close": 712.05
 },
 "IEF": {
 "date": "2026-12-03",
@@ -1808,7 +1808,7 @@
 },
 "MCHP": {
 "date": "2026-12-03",
-"close": 66.835
+"close": 66.84
 },
 "MCK": {
 "date": "2026-12-03",
@@ -3096,7 +3096,7 @@
 },
 "XBAL.TO": {
 "date": "2026-12-03",
-"close": 35.455
+"close": 35.46
 },
 "XBB.TO": {
 "date": "2026-12-03",
@@ -3212,7 +3212,7 @@
 },
 "XSB.TO": {
 "date": "2026-12-03",
-"close": 26.495
+"close": 26.5
 },
 "XUS.TO": {
 "date": "2026-12-03",
@@ -3240,7 +3240,7 @@
 },
 "ZAG.TO": {
 "date": "2026-12-03",
-"close": 13.405
+"close": 13.41
 },
 "ZBH": {
 "date": "2026-12-03",
@@ -3292,7 +3292,7 @@
 },
 "ZUT.TO": {
 "date": "2026-12-03",
-"close": 32.785
+"close": 32.79
 },
 "ZWB.TO": {
 "date": "2026-12-03",
