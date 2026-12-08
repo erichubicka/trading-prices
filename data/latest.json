@@ -1,5 +1,5 @@
 {
-"updated_at": "2026-12-08T07:53:06Z",
+"updated_at": "2026-12-08T19:31:18Z",
 "source": "Yahoo Finance via yfinance (unofficial; personal use)",
 "note": "Actual daily closes (NOT adjusted for splits or dividends). History in data/closes/YYYY-MM.json. Splits are listed in data/splits.json: divide prices before a split date by its ratio to compare. Dividends (ex-date -> cash per share) are in data/dividends.json.",
 "splits_last_90_days": {
@@ -351,8 +351,8 @@
 "close": 14.6
 },
 "BBD-B.TO": {
-"date": "2026-12-04",
-"close": 331.75
+"date": "2026-12-07",
+"close": 331.61
 },
 "BBUC.TO": {
 "date": "2026-12-07",
@@ -383,16 +383,16 @@
 "close": 195.27
 },
 "BEI-UN.TO": {
-"date": "2026-12-04",
-"close": 61.84
+"date": "2026-12-07",
+"close": 61.28
 },
 "BEN": {
 "date": "2026-12-07",
 "close": 33.6
 },
 "BEP-UN.TO": {
-"date": "2026-12-04",
-"close": 49.05
+"date": "2026-12-07",
+"close": 49.12
 },
 "BF-B": {
 "date": "2026-12-07",
@@ -507,8 +507,8 @@
 "close": 268.01
 },
 "CAR-UN.TO": {
-"date": "2026-12-04",
-"close": 31.76
+"date": "2026-12-07",
+"close": 31.57
 },
 "CARR": {
 "date": "2026-12-07",
@@ -763,8 +763,8 @@
 "close": 33.24
 },
 "CSH-UN.TO": {
-"date": "2026-12-04",
-"close": 22.92
+"date": "2026-12-07",
+"close": 22.01
 },
 "CSU.TO": {
 "date": "2026-12-07",
@@ -871,8 +871,8 @@
 "close": 504.42
 },
 "DIR-UN.TO": {
-"date": "2026-12-04",
-"close": 13.07
+"date": "2026-12-07",
+"close": 12.87
 },
 "DIS": {
 "date": "2026-12-07",
@@ -1655,8 +1655,8 @@
 "close": 33.03
 },
 "KMP-UN.TO": {
-"date": "2026-12-04",
-"close": 17.7
+"date": "2026-12-07",
+"close": 17.59
 },
 "KNT.TO": {
 "date": "2026-12-07",
@@ -2335,8 +2335,8 @@
 "close": 1035.23
 },
 "REI-UN.TO": {
-"date": "2026-12-04",
-"close": 22.51
+"date": "2026-12-07",
+"close": 22.19
 },
 "RF": {
 "date": "2026-12-07",
@@ -2643,8 +2643,8 @@
 "close": 72.99
 },
 "TECK-B.TO": {
-"date": "2026-12-04",
-"close": 80.68
+"date": "2026-12-07",
+"close": 79.54
 },
 "TEL": {
 "date": "2026-12-07",
