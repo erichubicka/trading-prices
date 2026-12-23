@@ -163,9 +163,6 @@
 "AQN.TO": [
 "tsx_composite"
 ],
-"ARE": [
-"sp500"
-],
 "ARE.TO": [
 "tsx_composite"
 ],
@@ -1276,6 +1273,9 @@
 "LMT": [
 "sp500"
 ],
+"LNG": [
+"sp500"
+],
 "LNR.TO": [
 "tsx_composite"
 ],
@@ -1382,9 +1382,6 @@
 "sp500"
 ],
 "MO": [
-"sp500"
-],
-"MOS": [
 "sp500"
 ],
 "MPC": [
@@ -1745,6 +1742,9 @@
 "sp500"
 ],
 "RMD": [
+"sp500"
+],
+"ROIV": [
 "sp500"
 ],
 "ROK": [

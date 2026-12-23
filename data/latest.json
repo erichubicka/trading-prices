@@ -1,5 +1,5 @@
 {
-"updated_at": "2026-12-23T02:54:58Z",
+"updated_at": "2026-12-23T14:53:06Z",
 "source": "Yahoo Finance via yfinance (unofficial; personal use)",
 "note": "Actual daily closes (NOT adjusted for splits or dividends). History in data/closes/YYYY-MM.json. Splits are listed in data/splits.json: divide prices before a split date by its ratio to compare. Dividends (ex-date -> cash per share) are in data/dividends.json.",
 "splits_last_90_days": {
@@ -19,7 +19,7 @@
 "2026-11-05": 3.0
 }
 },
-"symbols": 821,
+"symbols": 823,
 "missing": [],
 "usdcad": {
 "date": "2026-12-22",
@@ -1730,6 +1730,10 @@
 "date": "2026-12-21",
 "close": 609.81
 },
+"LNG": {
+"date": "2026-12-21",
+"close": 315.28
+},
 "LNR.TO": {
 "date": "2026-12-22",
 "close": 88.98
@@ -2357,6 +2361,10 @@
 "RMD": {
 "date": "2026-12-21",
 "close": 241.25
+},
+"ROIV": {
+"date": "2026-12-21",
+"close": 42.0
 },
 "ROK": {
 "date": "2026-12-21",
